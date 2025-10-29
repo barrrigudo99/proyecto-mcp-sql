@@ -5,3 +5,10 @@ MYSQL_CONFIG = {
     "password": "1234", # 🔹 Cambia por tu contraseña
     "database": "moviles" # 🔹 Cambia por tu base de datos
 }
+
+
+# 🔹 Lista de bases de datos disponibles
+DATABASES = [
+    "moviles",
+    "coches",
+]
